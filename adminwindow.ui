@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AdminWindow</class>
+ <widget class="QDialog" name="AdminWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>850</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Admin - Gestion Voitures</string>
+  </property>
+  <widget class="QWidget" name="verticalLayoutWidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QStackedWidget" name="stackedWidget">
+      <!-- Page Login -->
+      <widget class="QWidget" name="pageLogin">
+       <layout class="QVBoxLayout" name="verticalLayoutLogin">
+        <item>
+         <widget class="QLabel" name="labelTitreLogin">
+          <property name="text">
+           <string>Connexion Admin</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignHCenter|Qt::AlignTop</set>
+          </property>
+          <property name="styleSheet">
+           <string>font: bold 22pt; color: darkblue;</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QFormLayout" name="formLayoutLogin">
+          <item row="0" column="0">
+           <widget class="QLabel" name="labelUser">
+            <property name="text">
+             <string>Utilisateur :</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="lineEditUser"/>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="labelPass">
+            <property name="text">
+             <string>Mot de passe :</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLineEdit" name="lineEditPass">
+            <property name="echoMode">
+             <enum>QLineEdit::Password</enum>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btnLogin">
+          <property name="text">
+           <string>Connexion</string>
+          </property>
+          <property name="styleSheet">
+           <string>background-color: green; color: white; font: bold 12pt;</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <!-- Page Admin -->
+      <widget class="QWidget" name="pageAdmin">
+       <layout class="QVBoxLayout" name="verticalLayoutAdmin">
+        <item>
+         <widget class="QLabel" name="labelTitreAdmin">
+          <property name="text">
+           <string>Gestion des voitures et réservations</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignHCenter|Qt::AlignTop</set>
+          </property>
+          <property name="styleSheet">
+           <string>font: bold 18pt; color: darkgreen;</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalTables">
+          <item>
+           <widget class="QTableWidget" name="tableVoitures">
+            <property name="columnCount">
+             <number>2</number>
+            </property>
+            <property name="horizontalHeaderLabels">
+             <stringlist>ID;Modèle</stringlist>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QTableWidget" name="tableReservations">
+            <property name="columnCount">
+             <number>4</number>
+            </property>
+            <property name="horizontalHeaderLabels">
+             <stringlist>Client;Voiture;Début;Fin</stringlist>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalAjouterSupprimer">
+          <item>
+           <widget class="QLineEdit" name="lineEditModele">
+            <property name="placeholderText">
+             <string>Nom modèle voiture</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnAjouter">
+            <property name="text">
+             <string>Ajouter</string>
+            </property>
+            <property name="styleSheet">
+             <string>background-color: green; color: white; font: bold 12pt;</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnSupprimer">
+            <property name="text">
+             <string>Supprimer</string>
+            </property>
+            <property name="styleSheet">
+             <string>background-color: red; color: white; font: bold 12pt;</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnLogout">
+            <property name="text">
+             <string>Déconnexion</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
